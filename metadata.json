@@ -1,0 +1,6 @@
+{
+  "name": "VoiceCare – AI Hospital Navigation Assistant",
+  "description": "Multilingual voice and chat hospital navigation assistant with an interactive sample floor map in English, Hindi, and Kannada.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
